@@ -10,6 +10,16 @@ Working Papers
 
 <div class="paper-entry">
   <div class="paper-meta">
+    <p><a href="https://www.ifo.de/DocDL/cesifo1_wp13098.pdf"><strong>"Integration and Competition in Generative AI: Evidence from Google's AI Mode Rollout"</strong></a> with Adèle Diehl and Louis-Daniel Pape, 2026<br>
+    <a href="https://www.ifo.de/DocDL/cesifo1_wp13098.pdf">CESifo Working Paper No. 13098</a></p>
+  </div>
+  <div class="paper-abstract">
+    Integrating AI into an established search engine can divert demand from standalone competitors: Google's AI Mode rollout reduced ChatGPT website visits by about 6% over the first four weeks, primarily through fewer daily visitors arriving directly, with little change in visit frequency or duration among remaining visitors.
+  </div>
+</div>
+
+<div class="paper-entry">
+  <div class="paper-meta">
     <p><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5642430"><strong>"Cleanin' It Up: Unshrouding Hidden Fees on a Peer-to-Peer Platform"</strong></a> with Kevin Tran, Leonardo Madio, and Mark J. Tremblay, 2026<br>
     <a href="https://www.cesifo.org/en/publications/2024/working-paper/transparency-add-fees-peer-peer-platforms-evidence-airbnb">CESifo Working Paper No. 11574</a></p>
   </div>
