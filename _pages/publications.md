@@ -14,7 +14,7 @@ Working Papers
     <a href="https://www.ifo.de/DocDL/cesifo1_wp13098.pdf">CESifo Working Paper No. 13098</a></p>
   </div>
   <div class="paper-abstract">
-    Integrating AI into an established search engine can divert demand from standalone competitors: Google's AI Mode rollout reduced ChatGPT website visits by about 6% over the first four weeks, primarily through fewer daily visitors arriving directly, with little change in visit frequency or duration among remaining visitors.
+    Integrating AI into an established search engine can divert demand from standalone competitors: Google's AI Mode rollout reduced ChatGPT website visits by about 7.6% over the first four weeks, primarily through fewer daily visitors arriving directly, with little change in visit frequency or duration among remaining visitors.
   </div>
 </div>
 
